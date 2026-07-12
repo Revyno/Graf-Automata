@@ -241,7 +241,7 @@ if __name__ == "__main__":
     
     # KONFIGURASI KONEKSI NEO4J
     # Silakan sesuaikan URI, username, dan password Anda:
-    URI = "bolt://localhost:7687"
+    URI = "neo4j://localhost:7687"
     USER = "neo4j"
     PASSWORD = "password" # Sesuaikan dengan password database lokal
     

@@ -3,14 +3,13 @@ version: '3.8'
 services:
   neo4j:
     image: neo4j:latest
-    container_name: neo4j-tutorial
+    container_name: neo4j-uas
     ports:
-      - "7474:7474"   # Port untuk Neo4j Browser (UI Web)
-      - "7687:7687"   # Port Bolt untuk driver Python
+      - "7474:7474"   
+      - "7687:7687"  
     environment:
       - NEO4J_AUTH=neo4j/password
       - NEO4J_PLUGINS=["apoc", "graph-data-science"]
-      # Konfigurasi agar plugin APOC dan GDS bisa berjalan tanpa batasan (seperti di PDF)
       - NEO4J_dbms_security_procedures_unrestricted=apoc.*,gds.*
       - NEO4J_dbms_security_procedures_allowlist=apoc.*,gds.*
     volumes:
