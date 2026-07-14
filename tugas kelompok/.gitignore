@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Log internal / sementara (bukan deliverable)
+outputs/_*.log
+
+# Catatan: outputs/tables, outputs/figures, outputs/neo4j_import SENGAJA di-commit
+# karena merupakan artefak yang ditempel ke modul Word (PRD-2).

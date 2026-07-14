@@ -1,0 +1,4 @@
+change_rate,t_full_ms,t_incr_ms,speedup,sssp_dihindari_persen,wilcoxon_p
+2%,1953.86,325.95,19.0,83.9,6.10e-05
+5%,1969.33,174.49,17.76,91.6,3.05e-05
+10%,1962.6,253.28,13.86,87.9,3.05e-05
